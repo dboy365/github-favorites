@@ -13,6 +13,7 @@
 | [有所闻 NewsNook](https://github.com/t59688/newsnook) | 开箱即用的新闻聚合 App，内置新闻源，无广告无算法 | ⭐ 330 |
 | [MoonTechLab](https://github.com/MoonTechLab) | 影视聚合播放开源项目（LunaTV） | ⭐ 11.0k |
 | [FlClash](https://github.com/Vialibrex/FlClash) | 基于 Clash Meta 的多平台代理客户端，简单易用、开源无广告 | ⭐ 65.9k |
+| [OCLP](https://github.com/dortania/OpenCore-Legacy-Patcher) | OpenCore Legacy Patcher，让老款 Mac 也能升级安装新版 macOS | ⭐ 19.1k |
 
 ---
 
@@ -20,4 +21,4 @@
 
 - 这里只放我真正喜欢或常用的项目，方便随时查找访问
 - 想新增收藏，告诉助手「把 xx 添加到 GitHub 收藏」即可
-- 最后更新：2026-11-28
+- 最后更新：2026-11-29
