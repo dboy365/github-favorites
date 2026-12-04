@@ -16,6 +16,7 @@
 | [OCLP](https://github.com/dortania/OpenCore-Legacy-Patcher) | OpenCore Legacy Patcher，让老款 Mac 也能升级安装新版 macOS | ⭐ 19.1k |
 | [Keka](https://github.com/aonez/Keka) | macOS 免费开源压缩解压工具，支持 RAR/7Z 等 30+ 格式 | ⭐ 7.7k |
 | [FongMi TV](https://github.com/FongMi/Release/releases) | 开源 TVBox 影视客户端，点链接直达 releases 下载页 | ⭐ 10.9k |
+| [Marco Movie](https://github.com/Pilipala9919/MarcoMovie) | 多端自适应影视播放器，支持安卓/iOS/Windows/macOS/电视等 | ⭐ 1.6k |
 
 ---
 
@@ -23,4 +24,4 @@
 
 - 这里只放我真正喜欢或常用的项目，方便随时查找访问
 - 想新增收藏，告诉助手「把 xx 添加到 GitHub 收藏」即可
-- 最后更新：2026-12-02
+- 最后更新：2026-12-04
