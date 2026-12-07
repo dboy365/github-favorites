@@ -17,6 +17,7 @@
 | [Keka](https://github.com/aonez/Keka) | macOS 免费开源压缩解压工具，支持 RAR/7Z 等 30+ 格式 | ⭐ 7.7k |
 | [FongMi TV](https://github.com/FongMi/Release/releases) | 开源 TVBox 影视客户端，点链接直达 releases 下载页 | ⭐ 10.9k |
 | [Marco Movie](https://github.com/Pilipala9919/MarcoMovie) | 多端自适应影视播放器，支持安卓/iOS/Windows/macOS/电视等 | ⭐ 1.6k |
+| [Aerial TV](https://github.com/pengchujin/aerial-tv) | tvOS 风格的开源安卓电视桌面，无广告、开机自动接管，适合国产电视 | ⭐ 14.2k |
 
 ---
 
@@ -24,4 +25,4 @@
 
 - 这里只放我真正喜欢或常用的项目，方便随时查找访问
 - 想新增收藏，告诉助手「把 xx 添加到 GitHub 收藏」即可
-- 最后更新：2026-12-04
+- 最后更新：2026-12-07
