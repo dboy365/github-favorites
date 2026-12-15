@@ -20,6 +20,7 @@
 | [Aerial TV](https://github.com/pengchujin/aerial-tv) | tvOS 风格的开源安卓电视桌面，无广告、开机自动接管，适合国产电视 | ⭐ 14.2k |
 | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) | 跨平台（Win/Mac/Linux）Clash 图形客户端，基于 Tauri，开源无广告 | ⭐ 163.6k |
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | 开源 PDF 工具箱，合并/拆分/压缩/格式转换/OCR 等，可本地部署 | ⭐ 98.7k |
+| [PureMac](https://github.com/momenbasel/PureMac) | 免费开源 macOS 清理工具，零遥测、可审计，深度卸载残留（需 macOS 13+） | ⭐ 8.5k |
 
 ---
 
@@ -27,4 +28,4 @@
 
 - 这里只放我真正喜欢或常用的项目，方便随时查找访问
 - 想新增收藏，告诉助手「把 xx 添加到 GitHub 收藏」即可
-- 最后更新：2026-12-13
+- 最后更新：2026-12-15
